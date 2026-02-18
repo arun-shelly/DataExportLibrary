@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="DataExportLibrary/DataExportLibrary.csproj" />
+  <Project Path="ExportConsoleDemo/ExportConsoleDemo.csproj" />
+</Solution>
